@@ -49,7 +49,7 @@ class ScoresServiceTest :
 
             result.getOrNull()?.ts shouldBe NOW.toString()
             // The client never supplies the time, so it cannot forge one.
-            file.readLines().single().contains("\"ts\":\"$NOW\"") shouldBe true
+            file.readLines().single().contains(""""ts":"$NOW"""") shouldBe true
             file.delete()
         }
 
