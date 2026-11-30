@@ -40,7 +40,7 @@ class AnalyticsTest :
                 val response = client.get("/api/analytics")
 
                 response.status shouldBe HttpStatusCode.OK
-                response.bodyAsText() shouldContain "\"websiteId\": \"site-id\""
+                response.bodyAsText() shouldContain """"websiteId": "site-id""""
             }
         }
 
