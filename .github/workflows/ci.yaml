@@ -13,10 +13,10 @@ permissions:
   packages: write
 
 env:
-  GODOT_VERSION: 4.7.2-stable
+  GODOT_VERSION: 4.8-stable
   # Godot looks for templates in a directory named after the version it
   # reports, which drops the "-stable" and adds a dot.
-  GODOT_TEMPLATE_DIR: 4.7.2.stable
+  GODOT_TEMPLATE_DIR: 4.8.stable
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}

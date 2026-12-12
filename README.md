@@ -1,7 +1,7 @@
 # Chuckie Egg
 
 A faithful recreation of the 1983 BBC Micro 32K game **Chuckie Egg**, built in
-[Godot 4.7](https://godotengine.org/) with typed GDScript.
+[Godot 4.8](https://godotengine.org/) with typed GDScript.
 
 **▶ Play it at [egg.chrissearle.net](https://egg.chrissearle.net)** — in the browser, with a
 leaderboard for the last 24 hours, 7 days, 30 days and all time.
@@ -22,7 +22,7 @@ export builds are what remain — see [ROADMAP.md](ROADMAP.md).
 
 ## Running it
 
-Requires Godot 4.7 or newer. No addons, no external dependencies.
+Requires Godot 4.8 or newer. No addons, no external dependencies.
 
 ```sh
 godot                      # open the project

@@ -1,4 +1,4 @@
-# Chuckie Egg — Godot 4.6 Remake
+# Chuckie Egg — Godot 4.8 Remake
 
 A faithful recreation of the 1983 BBC 32K Chuckie Egg game.
 
@@ -121,6 +121,11 @@ on Linux and in the HTML5 export.
   - Move: Arrow keys
   - Jump: Space
 - The settings menu should allow key remapping. It does not need to resemble the original BBC key selection screen — a clean modern menu is fine.
+- Godot 4.8's built-in fullscreen shortcut (Alt+Enter, plus Ctrl+Cmd+F on macOS) is **turned
+  off** with `display/window/size/enable_toggle_fullscreen_shortcut=false`. The engine does not
+  consume the key event (`Window::_window_input` toggles, then still calls `push_input`), so
+  with it on, Alt+Enter would also reach `_unhandled_key_input` — submitting a high-score name,
+  or being captured as a key binding. The shortcut is platform-independent, so this covers web too.
 
 ---
 
