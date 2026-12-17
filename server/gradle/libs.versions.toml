@@ -13,7 +13,7 @@ kotlinx_serialization = "1.13.0"
 ktor = "3.6.2"
 log4j2 = "2.26.1"
 mockk = "1.14.13"
-prometheus = "1.18.0"
+prometheus = "1.18.1"
 
 [libraries]
 arrow-core = { group = "io.arrow-kt", name = "arrow-core", version.ref = "arrow" }
